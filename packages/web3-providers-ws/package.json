@@ -71,6 +71,6 @@
 		"@theqrl/web3-utils": "workspace:^",
 		"@types/ws": "8.18.2",
 		"isomorphic-ws": "5.0.0",
-		"ws": "8.23.0"
+		"ws": "8.23.1"
 	}
 }
